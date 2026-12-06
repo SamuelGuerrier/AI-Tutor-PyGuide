@@ -7,7 +7,7 @@ API usage/cost accounting, session context, hint-only guidance, and human review
 
 **Author:** Samuel Guerrier
 
-**Repository:** https://github.com/SamuelGuerrier/AI-Tutor
+**Repository:** https://github.com/SamuelGuerrier/AI-Tutor-PyGuide
 
 **Validation status:** 44 controlled software/interface checks passed. A recorded
 manual pilot contains nine requests, seven delivered responses, and seven saved
