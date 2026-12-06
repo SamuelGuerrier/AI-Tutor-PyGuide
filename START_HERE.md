@@ -2,7 +2,6 @@
 
 This project implements the five required Python tutoring modules. A completed
 manual evaluation and its measured results are included in docs/evaluation.
-Publish the source and record your demonstration before submitting the project.
 
 ## 1. Create your API key
 
@@ -20,7 +19,7 @@ Official setup references:
 
 ## 2. Open the project folder in Terminal
 
-Download and unzip the project package if it has been supplied in this chat.
+Download the repository ZIP from GitHub and extract it, or clone the repository.
 Open Terminal, type `cd ` (including the space), drag the extracted project
 folder into Terminal, and press Return. The correct folder contains app.py.
 
@@ -90,8 +89,6 @@ If you perform a new batch, describe it separately and use its actual results.
 The final demo should use real API responses and show the recorded evaluation
 evidence.
 
-## 6. Put the project in your repository
-
-Your repository is https://github.com/SamuelGuerrier/AI-Tutor. Follow GITHUB_SETUP.md.
+## 6. Protect local configuration
 The .env file and evaluation/results folder are intentionally ignored. Share
 only reviewed, sanitized evaluation evidence and never upload your key.

@@ -79,7 +79,6 @@ not to reveal solutions in other sections, but that behavior needs human review.
 | docs/TEST_RESULTS.md | Recorded local software validation, not live model evaluation. |
 | docs/evaluation/ | Completed manual-session export, request records, saved reviews, and measured summary. |
 | docs/AI_Tutor_Project_Report.docx | Five-page report with measured results and source notes. |
-| GITHUB_SETUP.md | Steps for publishing this code to the supplied repository. |
 
 Request flow: the app resolves a mode, supplies level and active-task context,
 sends bounded recent history to the API, validates the structured response,
