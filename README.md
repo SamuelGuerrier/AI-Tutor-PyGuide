@@ -16,8 +16,8 @@ one hint-validation failure remain in the record; the hint succeeded after a fix
 The reviews were assisted judgments, so the pilot does not establish general
 accuracy or learning gains. See [recorded evidence](docs/evaluation/README.md).
 
-The five-page [project report](docs/AI_Tutor_Project_Report.docx) explains the
-design, measured pilot results, validation, and limitations.
+The five-page project report is provided separately and explains the design,
+measured pilot results, validation, and limitations.
 
 ## Start
 
@@ -78,7 +78,6 @@ not to reveal solutions in other sections, but that behavior needs human review.
 | tests/ | Automated logic and UI tests using injected responses. |
 | docs/TEST_RESULTS.md | Recorded local software validation, not live model evaluation. |
 | docs/evaluation/ | Completed manual-session export, request records, saved reviews, and measured summary. |
-| docs/AI_Tutor_Project_Report.docx | Five-page report with measured results and source notes. |
 
 Request flow: the app resolves a mode, supplies level and active-task context,
 sends bounded recent history to the API, validates the structured response,
