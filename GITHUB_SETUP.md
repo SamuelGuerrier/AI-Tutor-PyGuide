@@ -72,8 +72,8 @@ The completed manual pilot is already included in docs/evaluation, with the
 original session export, request table, seven saved reviews, and measured summary.
 The report is docs/AI_Tutor_Project_Report.docx. The optional batch runner's raw
 evaluation/results folder remains ignored. Verify the repository is accessible
-to the instructor and include its URL in your submission. Record the video using
-DEMO_GUIDE.md and submit it as a separate file/link according to the course instructions.
+to the instructor and include its URL in your submission. Submit the recorded video
+as a separate file/link according to the course instructions.
 
 Official GitHub guides:
 - https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github

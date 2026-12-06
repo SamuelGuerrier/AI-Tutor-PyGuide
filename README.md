@@ -17,8 +17,7 @@ The reviews were assisted judgments, so the pilot does not establish general
 accuracy or learning gains. See [recorded evidence](docs/evaluation/README.md).
 
 The five-page [project report](docs/AI_Tutor_Project_Report.docx) explains the
-design, measured pilot results, validation, and limitations. Follow
-[DEMO_GUIDE.md](DEMO_GUIDE.md) when recording the required demonstration video.
+design, measured pilot results, validation, and limitations.
 
 ## Start
 
@@ -80,7 +79,6 @@ not to reveal solutions in other sections, but that behavior needs human review.
 | docs/TEST_RESULTS.md | Recorded local software validation, not live model evaluation. |
 | docs/evaluation/ | Completed manual-session export, request records, saved reviews, and measured summary. |
 | docs/AI_Tutor_Project_Report.docx | Five-page report with measured results and source notes. |
-| DEMO_GUIDE.md | Recording sequence with exact test prompts and narration. |
 | GITHUB_SETUP.md | Steps for publishing this code to the supplied repository. |
 
 Request flow: the app resolves a mode, supplies level and active-task context,

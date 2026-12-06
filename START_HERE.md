@@ -53,10 +53,10 @@ outputs, and set its current input/output rates. Restart the app after changes.
 
 ## 4. Check each required function
 
-Follow DEMO_GUIDE.md. It contains exact prompts for concept explanation,
-annotated examples, syntax/logic debugging, exercise creation, and feedback on
-both incorrect and correct answers. Keep the same session for an exercise and
-its feedback, so the tutor knows what task it is evaluating.
+Check concept explanation, annotated examples, syntax/logic debugging,
+exercise creation, and feedback on both incorrect and correct answers. Keep the
+same session for an exercise and its feedback, so the tutor knows what task it
+is evaluating.
 
 ## 5. Review the recorded evaluation and run additional checks
 
@@ -88,7 +88,7 @@ python evaluate.py --summarize evaluation/results/RUN/reviews.csv
 
 If you perform a new batch, describe it separately and use its actual results.
 The final demo should use real API responses and show the recorded evaluation
-evidence. DEMO_GUIDE.md includes the measured pilot numbers and suggested narration.
+evidence.
 
 ## 6. Put the project in your repository
 
