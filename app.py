@@ -51,7 +51,7 @@ with st.sidebar:
         st.caption("A successful request will confirm account/model access.")
     else:
         st.warning("API setup needed")
-        st.caption("Add OPENAI_API_KEY to the .env file and restart. See START_HERE.md.")
+        st.caption("Add OPENAI_API_KEY to the .env file and restart. See README.md for setup instructions.")
     if st.button("Start a new session", width="stretch"):
         st.session_state.learning_session = LearningSession()
         st.session_state.ratings = {}

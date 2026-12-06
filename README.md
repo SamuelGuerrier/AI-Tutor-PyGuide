@@ -21,9 +21,17 @@ measured pilot results, validation, and limitations.
 
 ## Start
 
-For a Mac walkthrough, read [START_HERE.md](START_HERE.md).
+Python 3.11+ is required. On macOS, run the included launcher from the project
+folder:
 
-Python 3.11+ is required. On macOS/Linux:
+```bash
+bash start_mac.sh
+```
+
+The launcher creates a virtual environment, installs dependencies, and prompts
+privately for an API key if one is not configured.
+
+For manual setup on macOS/Linux:
 
 ```bash
 python3 -m venv .venv
